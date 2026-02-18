@@ -1,0 +1,28 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "6995d790795c5006ef214f99",
+  "description": "Analyzes content for SEO performance, identifies target keywords, evaluates readability, provides optimization recommendations, meta description suggestions, and an overall SEO score using real-time search data.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "seo_score": "number",
+    "readability_score": "number",
+    "primary_keywords": "string",
+    "secondary_keywords": "string",
+    "meta_description": "string",
+    "optimization_tips": "string",
+    "content_analysis": "string",
+    "keyword_density": "string"
+  },
+  "example_response": {
+    "seo_score": 0,
+    "readability_score": 0,
+    "primary_keywords": "sample string",
+    "secondary_keywords": "sample string",
+    "meta_description": "sample string",
+    "optimization_tips": "sample string",
+    "content_analysis": "sample string",
+    "keyword_density": "sample string"
+  }
+}

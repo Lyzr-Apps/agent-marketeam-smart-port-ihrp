@@ -1,0 +1,45 @@
+{
+  "agents": [
+    {
+      "node_id": "content_writer_agent",
+      "agent_id": "6995d7904a9c68de2584b902",
+      "name": "Content Writer Agent",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "agent_type": "json",
+      "image_output": false,
+      "voice_output": false,
+      "file_output": false,
+      "response_schema_file": "response_schemas/content_writer_agent_response.json"
+    },
+    {
+      "node_id": "seo_analyst_agent",
+      "agent_id": "6995d790795c5006ef214f99",
+      "name": "SEO Analyst Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "agent_type": "json",
+      "image_output": false,
+      "voice_output": false,
+      "file_output": false,
+      "response_schema_file": "response_schemas/seo_analyst_agent_response.json"
+    },
+    {
+      "node_id": "graphic_designer_agent",
+      "agent_id": "6995d7907137f607943cfe29",
+      "name": "Graphic Designer Agent",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "agent_type": "json",
+      "image_output": true,
+      "image_output_config": {
+        "model": "gemini/gemini-3-pro-image-preview"
+      },
+      "voice_output": false,
+      "file_output": false,
+      "response_schema_file": "response_schemas/graphic_designer_agent_response.json"
+    }
+  ],
+  "rag_ids": [],
+  "schedules": []
+}

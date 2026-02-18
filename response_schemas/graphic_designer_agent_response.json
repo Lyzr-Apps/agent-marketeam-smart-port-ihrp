@@ -1,0 +1,26 @@
+{
+  "agent_name": "Graphic Designer Agent",
+  "agent_id": "6995d7907137f607943cfe29",
+  "description": "Generates marketing visuals, social media graphics, banners, thumbnails, and promotional images based on user's text description of desired visual, style preferences, and dimensions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "description": "string",
+    "style": "string",
+    "prompt_used": "string"
+  },
+  "example_response": {
+    "description": "sample string",
+    "style": "sample string",
+    "prompt_used": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "content_writer_agent",
+        "type": "Agent",
+        "label": "Content Writer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6995d7904a9c68de2584b902"
+      },
+      {
+        "id": "seo_analyst_agent",
+        "type": "Agent",
+        "label": "SEO Analyst Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6995d790795c5006ef214f99"
+      },
+      {
+        "id": "graphic_designer_agent",
+        "type": "Agent",
+        "label": "Graphic Designer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6995d7907137f607943cfe29"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "content_writer_agent"
+      },
+      {
+        "source": "input_node",
+        "target": "seo_analyst_agent"
+      },
+      {
+        "source": "input_node",
+        "target": "graphic_designer_agent"
+      }
+    ]
+  }
+}
